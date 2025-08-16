@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of theguywithglasses - Explorer, photographer, and storyteller capturing life through Meta Ray-Bans"
+    />
+    <title>theguywithglasses | Portfolio</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Roboto+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body class="antialiased">
+    <!-- Header -->
+    <header
+      id="header"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    >
+      <nav
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a
+          href="#"
+          class="text-2xl font-bold tracking-wider hover:text-blue-400 transition-colors"
+          >theguywithglasses</a
+        >
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#about" class="hover:text-blue-400 transition-colors"
+            >About</a
+          >
+          <a href="#gallery" class="hover:text-blue-400 transition-colors"
+            >Through The Lens</a
+          >
+          <a href="#journeys" class="hover:text-blue-400 transition-colors"
+            >Journeys</a
+          >
+          <a href="#music" class="hover:text-blue-400 transition-colors"
+            >Soundtrack</a
+          >
+          <a
+            href="#contact"
+            class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors"
+            >Contact</a
+          >
+        </div>
+        <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+          <i data-feather="menu" class="h-6 w-6"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden fixed inset-0 glass-effect z-40"
+    >
+      <div class="flex justify-end p-6">
+        <button id="close-mobile-menu">
+          <i data-feather="x" class="h-6 w-6"></i>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-center justify-center h-full space-y-8 text-xl"
+      >
+        <a
+          href="#about"
+          class="mobile-menu-link hover:text-blue-400 transition-colors"
+          >About</a
+        >
+        <a
+          href="#gallery"
+          class="mobile-menu-link hover:text-blue-400 transition-colors"
+          >Through The Lens</a
+        >
+        <a
+          href="#journeys"
+          class="mobile-menu-link hover:text-blue-400 transition-colors"
+          >Journeys</a
+        >
+        <a
+          href="#music"
+          class="mobile-menu-link hover:text-blue-400 transition-colors"
+          >Soundtrack</a
+        >
+        <a
+          href="#contact"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors"
+          >Contact</a
+        >
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <main>
+      <section
+        class="hero-bg h-screen flex items-center justify-center text-white text-center relative"
+      >
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="relative z-10 px-4">
+          <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+            Seeing the World, Differently.
+          </h1>
+          <p
+            class="text-lg md:text-xl max-w-2xl mx-auto font-light text-slate-300"
+          >
+            An unfiltered journey through my eyes—and my Meta Ray-Bans.
+            Explorer, music head, and storyteller.
+          </p>
+          <div class="mt-8">
+            <a
+              href="#gallery"
+              class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-transform transform hover:scale-105 inline-block"
+              >View My World</a
+            >
+          </div>
+          <div
+            class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce"
+          >
+            <a href="#about">
+              <i data-feather="arrow-down" class="h-8 w-8 text-white"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-20 md:py-32 section-glow">
+        <div class="container mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+              <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-100">
+                I'm the guy with glasses.
+              </h2>
+              <p class="mb-6 text-slate-400">
+                Not just any glasses. My Meta Ray-Bans are more than a tool;
+                they're my co-pilot in exploration. They allow me to capture the
+                world as I see it, in its raw, fleeting beauty, without the
+                filter of a screen. This portfolio is a collection of those
+                moments.
+              </p>
+              <p class="mb-6 text-slate-400">
+                From the vibrant streets of Mumbai to the serene landscapes of
+                Ladakh, my journey is about chasing curiosity. It's about
+                finding the rhythm in a bustling city, the story in a stranger's
+                smile, and the perfect song for a sunset drive.
+              </p>
+              <p class="text-slate-400">
+                This is my world—a blend of spontaneous travel, curated
+                lifestyles, and a perpetual soundtrack. Welcome.
+              </p>
+            </div>
+            <div class="order-1 md:order-2">
+              <img
+                src="images/portrait-rayban.jpg"
+                alt="Portrait of the guy with Meta Ray-Bans"
+                class="rounded-lg shadow-2xl w-full h-auto object-cover"
+                onerror="this.onerror=null;this.src='images/potrait.jpeg';"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section
+        id="gallery"
+        class="py-20 md:py-32 bg-black bg-opacity-20 section-glow"
+      >
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-100">
+              Through The Lens
+            </h2>
+            <p class="text-lg text-slate-400 mt-2 max-w-2xl mx-auto">
+              A first-person perspective of my adventures. Captured hands-free,
+              lived fully.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Gallery Item - Hyderabad -->
+            <div
+              class="group relative overflow-hidden rounded-lg gallery-item cursor-pointer"
+            >
+              <img
+                src="images/gallery-hyderabad.jpg"
+                alt="Charminar at dusk"
+                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                onerror="this.onerror=null;this.src='images/gallery-quiet.jpg';"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-bold">
+                    Charminar Evenings
+                  </h3>
+                  <p class="text-slate-300">Hyderabad</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gallery Item - Kolkata -->
+            <div
+              class="group relative overflow-hidden rounded-lg gallery-item cursor-pointer"
+            >
+              <img
+                src="images/gallery-kolkata.jpg"
+                alt="Howrah Bridge at dusk"
+                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+                onerror="this.onerror=null;this.src='images/gallery-ghats.jpg';"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-bold">Riverside Walks</h3>
+                  <p class="text-slate-300">Kolkata</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Placeholder - More coming -->
+            <div
+              class="group relative overflow-hidden rounded-lg gallery-item cursor-default flex items-center justify-center bg-slate-900"
+            >
+              <div class="p-8 text-center">
+                <h3 class="text-xl font-bold text-slate-100">
+                  More Coming Soon
+                </h3>
+                <p class="text-slate-400 mt-2">
+                  I'm adding new locations — check back later.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journeys Section -->
+      <section id="journeys" class="py-20 md:py-32 section-glow">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-100">
+              Journeys & Destinations
+            </h2>
+            <p class="text-lg text-slate-400 mt-2 max-w-2xl mx-auto">
+              A log of my wanderings. Each pin a story, each city a new chapter.
+            </p>
+          </div>
+          <div class="max-w-4xl mx-auto">
+            <div class="space-y-8">
+              <!-- Journey Item -->
+              <div
+                class="flex flex-col sm:flex-row items-center glass-effect p-6 rounded-lg"
+              >
+                <div class="flex-shrink-0 mb-4 sm:mb-0 sm:mr-6">
+                  <span class="font-roboto-mono text-blue-400">[ 2024 ]</span>
+                </div>
+                <div class="text-center sm:text-left">
+                  <h3 class="text-xl font-bold text-slate-100">
+                    The Spiti Valley Circuit
+                  </h3>
+                  <p class="text-slate-400 mt-1">
+                    A high-altitude odyssey through the Himalayas. Remote
+                    monasteries, stunning landscapes, and a true test of spirit.
+                  </p>
+                </div>
+              </div>
+              <!-- Journey Item -->
+              <div
+                class="flex flex-col sm:flex-row items-center glass-effect p-6 rounded-lg"
+              >
+                <div class="flex-shrink-0 mb-4 sm:mb-0 sm:mr-6">
+                  <span class="font-roboto-mono text-blue-400">[ 2023 ]</span>
+                </div>
+                <div class="text-center sm:text-left">
+                  <h3 class="text-xl font-bold text-slate-100">
+                    Golden Triangle Road Trip
+                  </h3>
+                  <p class="text-slate-400 mt-1">
+                    Exploring the historic heart of India, from the chaos of
+                    Delhi to the grandeur of Agra and the royalty of Jaipur.
+                  </p>
+                </div>
+              </div>
+              <!-- Journey Item -->
+              <div
+                class="flex flex-col sm:flex-row items-center glass-effect p-6 rounded-lg"
+              >
+                <div class="flex-shrink-0 mb-4 sm:mb-0 sm:mr-6">
+                  <span class="font-roboto-mono text-blue-400">[ 2022 ]</span>
+                </div>
+                <div class="text-center sm:text-left">
+                  <h3 class="text-xl font-bold text-slate-100">
+                    Backpacking Through Kerala
+                  </h3>
+                  <p class="text-slate-400 mt-1">
+                    From the serene backwaters of Alleppey to the tea
+                    plantations of Munnar. A journey through 'God's Own
+                    Country'.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Music Section -->
+      <section
+        id="music"
+        class="py-20 md:py-32 bg-black bg-opacity-20 section-glow"
+      >
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-100">
+              Soundtrack of My Life
+            </h2>
+            <p class="text-lg text-slate-400 mt-2 max-w-2xl mx-auto">
+              Life's too short for bad music. Here are the current soundwaves
+              fueling my adventures.
+            </p>
+          </div>
+          <div class="max-w-4xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <a
+                href="https://www.instagram.com/reel/DM2OXg-sEs_/?igsh=NGMzMHhneGxkZ3J6"
+                target="_blank"
+                class="glass-effect p-6 rounded-lg hover:scale-105 transform transition"
+              >
+                <h3 class="text-xl font-bold text-slate-100">Neon Roads</h3>
+                <p class="text-slate-400 mt-2">
+                  Midnight Drive — a vibey synth loop I used in a night-city
+                  reel.
+                </p>
+                <p class="text-sm mt-4 text-blue-400 underline">Open Reel</p>
+              </a>
+              <a
+                href="https://www.instagram.com/reel/DLKZg6ZSRWn/?igsh=MW9waDRoNTZvbXdtaA=="
+                target="_blank"
+                class="glass-effect p-6 rounded-lg hover:scale-105 transform transition"
+              >
+                <h3 class="text-xl font-bold text-slate-100">Dusk Strings</h3>
+                <p class="text-slate-400 mt-2">
+                  Sunset Raga — mellow acoustic loop featured in my travel
+                  montage.
+                </p>
+                <p class="text-sm mt-4 text-blue-400 underline">Open Reel</p>
+              </a>
+              <a
+                href="https://www.instagram.com/reel/DEbjIUqyyzE/?igsh=MW9wejRqODRwNm83YQ=="
+                target="_blank"
+                class="glass-effect p-6 rounded-lg hover:scale-105 transform transition"
+              >
+                <h3 class="text-xl font-bold text-slate-100">Beatwave</h3>
+                <p class="text-slate-400 mt-2">
+                  Echoes in Crowd — energetic percussion I used for concert
+                  clips.
+                </p>
+                <p class="text-sm mt-4 text-blue-400 underline">Open Reel</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-20 md:py-32 section-glow">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold text-slate-100">
+            Let's Connect
+          </h2>
+          <p class="text-lg text-slate-400 mt-2 max-w-2xl mx-auto">
+            Have a story to share, a project in mind, or just want to talk about
+            the best driving songs? Drop me a line.
+          </p>
+          <div class="mt-8">
+            <a
+              href="mailto:youremail@example.com"
+              class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-transform transform hover:scale-105 inline-block"
+              >Say Hello</a
+            >
+          </div>
+          <div class="flex justify-center space-x-6 mt-12">
+            <a
+              href="https://www.instagram.com/abhisek.k.official?igsh=czhwbHB2d3FycHow&utm_source=qr"
+              target="_blank"
+              class="text-slate-400 hover:text-blue-400 transition-colors"
+              ><i data-feather="instagram" class="h-7 w-7"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/share/1Lqjz1YjtU/?mibextid=wwXIfr"
+              target="_blank"
+              class="text-slate-400 hover:text-blue-400 transition-colors"
+              ><i data-feather="facebook" class="h-7 w-7"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800">
+      <div class="container mx-auto px-6 text-center text-slate-500">
+        <p>
+          &copy; <span id="current-year"></span> theguywithglasses. All rights
+          reserved.
+        </p>
+        <p class="text-sm mt-2">Designed with curiosity, built with code.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
